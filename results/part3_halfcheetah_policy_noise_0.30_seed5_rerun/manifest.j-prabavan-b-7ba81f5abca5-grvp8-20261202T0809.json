@@ -44,5 +44,37 @@
       }
     }
   ],
-  "runs": {}
+  "runs": {
+    "TD3_HalfCheetah-v5_5": {
+      "command": [
+        "/home/renku/work/RL-P46-2026/main.py",
+        "--policy",
+        "TD3",
+        "--env",
+        "HalfCheetah-v5",
+        "--seed",
+        "5",
+        "--max_timesteps",
+        "1000000",
+        "--start_timesteps",
+        "10000",
+        "--eval_freq",
+        "5000",
+        "--results_dir",
+        "/home/renku/work/RL-P46-2026/results/part3_halfcheetah_policy_noise_0.30_seed5_rerun",
+        "--hidden_sizes",
+        "400",
+        "300",
+        "--actor_lr",
+        "1e-3",
+        "--critic_lr",
+        "1e-3",
+        "--batch_size",
+        "100",
+        "--policy_noise",
+        "0.30"
+      ],
+      "seconds": 11508
+    }
+  }
 }
